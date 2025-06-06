@@ -1,4 +1,4 @@
-## Welcome to the work_with_git wiki!
+## Welcome to the devops1 wiki!
 
 ### Sections:
 - [about_program](https://github.com/Sergo-Shmel/devops1/blob/master/README.md)
